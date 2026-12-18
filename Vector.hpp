@@ -70,8 +70,6 @@ class Vector
 };
 
 template<is_arithmetic K>
-Vector<K>	linear_combination( std::initializer_list<Vector<K>> u, std::initializer_list<K> coefs );
-template<is_arithmetic K>
 Vector<K>	linear_combination( const std::vector<Vector<K>>& u, const std::vector<K>& coefs );
 template<is_arithmetic K>
 K			lerp( K a, K b, double t );
